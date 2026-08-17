@@ -26,5 +26,9 @@
     "noUnusedLocals": false,
     "noUnusedParameters": false,
     "noPropertyAccessFromIndexSignature": false
-  }
+  },
+
+  // Each workspace package has its own tsconfig; keep generated clients out of
+  // the root program too.
+  "exclude": ["node_modules", "packages/*/generated"]
 }

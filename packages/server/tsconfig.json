@@ -26,5 +26,10 @@
     "noUnusedLocals": false,
     "noUnusedParameters": false,
     "noPropertyAccessFromIndexSignature": false
-  }
+  },
+
+  // `allowJs` would otherwise pull ~1.2 MB of minified Prisma runtime JS into
+  // the program. Types still resolve: files reached through an import are
+  // loaded regardless of `exclude`.
+  "exclude": ["node_modules", "generated"]
 }

@@ -27,6 +27,7 @@ export const chatController = {
 
       res.json({ message: response.message });
     } catch (error) {
+      console.error('[chat] generation failed:', error);
       res.status(500).json({ error: 'Failed to generate a response.' });
     }
   },
